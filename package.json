@@ -1,0 +1,42 @@
+{
+  "name": "bot-user-docs",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.30.1",
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "predev": "node scripts/sync-content.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/sync-content.mjs",
+    "build": "next build",
+    "postinstall": "fumadocs-mdx",
+    "preview": "mkdir -p .preview && ln -sfn ../out .preview/bot-user-docs && python3 -m http.server 3000 --directory .preview"
+  },
+  "dependencies": {
+    "@fuma-translate/react": "^1.0.2",
+    "clsx": "^2.1.1",
+    "fumadocs-core": "^16.14.5",
+    "fumadocs-mdx": "^15.2.3",
+    "fumadocs-ui": "^16.14.5",
+    "lucide-react": "^1.32.0",
+    "mdast-util-to-markdown": "^2.1.2",
+    "next": "^16.3.1",
+    "next-themes": "^0.4.6",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "tailwind-merge": "^3.6.0",
+    "unified": "^11.0.5",
+    "unist-util-visit": "^5.1.0"
+  },
+  "devDependencies": {
+    "@sindresorhus/slugify": "^3.0.0",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/mdast": "^4.0.4",
+    "@types/mdx": "^2.0.14",
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+  }
+}

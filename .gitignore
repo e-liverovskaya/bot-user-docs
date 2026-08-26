@@ -1,0 +1,13 @@
+
+.ai-workflow
+.DS_Store
+node_modules
+.next
+out
+.source
+.preview
+
+# Generated from assets/ by scripts/sync-content.mjs — never edit by hand.
+content/
+public/media/
+.temp

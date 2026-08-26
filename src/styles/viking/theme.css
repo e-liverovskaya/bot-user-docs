@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+
+  --c-success: #07b378;
+  --c-error: #e23b52;
+  --c-warning: #f48a09;
+  --c-info: #265bd7;
+
+  --c-page: #f7f9fb;
+
+  --c-text-1: #101720;
+  --c-text-2: #64707e;
+
+  --c-bg-1: #ffffff;
+  --c-bg-2: #dfe4ea;
+  --c-bg-3: #ffffff;
+  --c-bg-4: #ffffff;
+
+  --c-border-1: #e7ebf0;
+
+  --c-accent: #d01c55;
+
+  --c-price-bid: var(--c-success);
+  --c-price-ask: var(--c-error);
+  --c-shadow-table: linear-gradient(90deg, hsla(0, 0%, 2%, 0), #ececec);
+  --c-shadow-table-reverse: linear-gradient(270deg, hsla(0, 0%, 2%, 0), #ececec);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --c-success: #12c98a;
+  --c-error: #ff5162;
+  --c-warning: #f48a09;
+  --c-info: #265bd7;
+
+  --c-page: #0f141b;
+
+  --c-text-1: #e8ecf2;
+  --c-text-2: #7d8896;
+
+  --c-bg-1: #1c2530;
+  --c-bg-2: #1c2530;
+  --c-bg-3: #131a22;
+  --c-bg-4: #0e1219;
+
+  --c-border-1: #1a2430;
+
+  --c-accent: #d01c55;
+  --c-shadow-table: linear-gradient(90deg, hsla(0, 0%, 6%, 0), #000);
+  --c-shadow-table-reverse: linear-gradient(270deg, hsla(0, 0%, 6%, 0), #000);
+}

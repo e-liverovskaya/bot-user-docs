@@ -1,0 +1,5 @@
+@theme {
+  --default-font-family: var(--font-barlow), system-ui, sans-serif;
+  --font-sans: var(--font-barlow), system-ui, sans-serif;
+  --font-serif: var(--font-barlow), system-ui, sans-serif;
+}
