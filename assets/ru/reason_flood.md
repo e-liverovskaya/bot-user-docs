@@ -1,5 +1,5 @@
 ---
-title: Ошибка REASON_FLOOD: причины и устранение
+title: 'Ошибка REASON_FLOOD: причины и устранение'
 section: 16
 description: Чем отличается REASON_FLOOD от REASON_FLOOD_LOCAL, чем опасен флуд и какими настройками портфеля его устранить.
 ---
